@@ -22,7 +22,7 @@ public class retangulo {
 
     public String toString(){
         return String.format(
-                "area: %.2f%nPerimetro: %.2f%n Diagonal: %.2f%n",
+                "area: %.2f%nPerimetro: %.2f%n Diagonal: %.3f%n",
                 area(), perimetro(), diagonal()
         );
     }
